@@ -96,6 +96,9 @@ pip install polars pyarrow numpy scipy lightgbm torch tqdm
 
 ```
 
+Дополнительно ссылка на kaggle ноутбук, где генерируется answers_extra.csv и answers.csv:
+https://www.kaggle.com/code/igorvorobev7892/stage1-clean-v2
+
 ### 2. Структура папок
 
 Положите исходные файлы данных — в папку `data/`:
